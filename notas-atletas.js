@@ -3,9 +3,9 @@
  * @autor Gabriel Da Silva Alecrim 
  */
 
-/**Função que receber os nomes dos atletas e suas notas */
+/**Função que receber uma matriz de objetos com os nomes dos atletas e suas notas */
 function AnaliseDosAtletas(atletas){
-        let dadosAtletas=atletas;/**variável que recebera a matriz atletas com os nomes e notas dos atletas */
+        let dadosAtletas=atletas;/**variável que recebera a matriz de objetos(atletas) com os nomes e notas dos atletas */
         let notasAtletas=[];/** variável que recebera as notas dos atletas */
         let resultadoDosAtletas=[]/**variável que retornara os nomes dos atletas, suas notas, é a média deles */
         let medias = [];/**variável usada para guarda as medias de cada atleta */
