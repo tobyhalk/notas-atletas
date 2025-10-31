@@ -32,7 +32,7 @@ function AnaliseDosAtletas(atletas){
         return  resultadoDosAtletas;
     }
 
-
+/** matriz de objeto com os nomes e notas dos atletas*/
 let atletas = [
  {
    nome: "Cesar Abascal",
@@ -51,4 +51,5 @@ let atletas = [
    notas: [10, 10, 10, 9, 9.5]
  }
 ];
+/**mostra no console o retorno da função 'AnaliseDosAltetas'*/
 console.log(AnaliseDosAtletas(atletas));
