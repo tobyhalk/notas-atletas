@@ -28,7 +28,7 @@ function AnaliseDosAtletas(atletas){
                 media:medias[x]
             }
         }
-        /**retorn o arry resultadoDosAtletas */
+        /**retorn o arry de objetos resultadoDosAtletas */
         return  resultadoDosAtletas;
     }
 
